@@ -1,0 +1,1 @@
+go run github.com/josephspurrier/goversioninfo/cmd/goversioninfo@latest -platform-specific
